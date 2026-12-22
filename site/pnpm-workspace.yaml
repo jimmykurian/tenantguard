@@ -12,3 +12,6 @@ overrides:
   # mermaid's 11.x line pins katex ^0.16, which has a published advisory fixed in 0.18.2. The
   # docs' diagrams use no math, so katex isn't exercised either way.
   'katex@<0.18.2': '^0.18.2'
+  # svgo, which astro brings in, resolves css-select 6, which pins css-what ^7; the published
+  # advisories for css-what are fixed in 8.1.0. The site's build optimizes no SVG with svgo.
+  'css-what@<8.1.0': '^8.1.0'
