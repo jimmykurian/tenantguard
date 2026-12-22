@@ -10,6 +10,8 @@
     <ProjectReference Include="../../src/TenantGuard.Analyzers/TenantGuard.Analyzers.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
     <PackageReference Include="Finbuckle.MultiTenant.AspNetCore" />
     <PackageReference Include="Finbuckle.MultiTenant.EntityFrameworkCore" />
+    <!-- Not used directly: lifts the version Finbuckle.MultiTenant.AspNetCore brings past an advisory. -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" />
     <!-- Lets dotnet ef and dotnet tenantguard validate create the context from the app's host. -->
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />

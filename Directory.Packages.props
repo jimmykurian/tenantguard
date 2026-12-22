@@ -82,6 +82,11 @@
   <ItemGroup Label="Samples only">
     <PackageVersion Include="Finbuckle.MultiTenant.AspNetCore" Version="10.1.5" />
     <PackageVersion Include="Finbuckle.MultiTenant.EntityFrameworkCore" Version="10.1.5" />
+    <!--
+      Pinned past the advisory on 10.0.15 and earlier: transitive from Finbuckle's ASP.NET Core
+      package, through Microsoft.IdentityModel.Tokens.
+    -->
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
   </ItemGroup>
 
 </Project>
