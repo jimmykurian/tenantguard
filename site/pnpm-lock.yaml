@@ -8,7 +8,7 @@ overrides:
   katex@<0.18.2: ^0.18.2
   css-what@<8.1.0: ^8.1.0
   parse5@<8.1.1: ^8.1.1
-  domutils@<4.1.0: ^4.1.0
+  css-select@<7.0.0: ^7.0.0
 
 importers:
 
@@ -1038,6 +1038,10 @@ packages:
   boolbase@1.0.0:
     resolution: {integrity: sha1-aN/1++YMUes3cl6p4+0xDcwed24=}
 
+  boolbase@2.0.0:
+    resolution: {integrity: sha1-gylo0hHVwAjYM7huBJuzlDA25bE=}
+    engines: {node: '>=20.19.0'}
+
   ccount@2.0.1:
     resolution: {integrity: sha1-F6O/gjAuCHDW2kOgExGovAKj7PU=}
 
@@ -1100,8 +1104,9 @@ packages:
   crossws@0.3.5:
     resolution: {integrity: sha1-2q0zHUQUjqZQAJi8hYhp86WrgaY=}
 
-  css-select@6.0.0:
-    resolution: {integrity: sha1-fmPwmIGtEYCECRBI7VQ3htrZZkQ=}
+  css-select@7.0.0:
+    resolution: {integrity: sha1-dTK6tZd7Hw6DvBYDZmHb4JaLTew=}
+    engines: {node: '>=20.19.0'}
 
   css-selector-parser@3.3.0:
     resolution: {integrity: sha1-GjQiDXZ2LJKa6ZmT31pgch9QUII=}
@@ -1329,16 +1334,9 @@ packages:
     resolution: {integrity: sha512-qSwy2wBIDAEcElArdIvo2TIarfWJuyKrtmNFPQ43l3ADeEdvXxTcmjFKb+Xw+1ryolATMQLCsecVnypTnFeHKg==}
     engines: {node: '>=20.19.0'}
 
-  domelementtype@2.3.0:
-    resolution: {integrity: sha1-XEXo6GmVJiYzHXqrMm0B2vZdWJ0=}
-
   domelementtype@3.0.0:
     resolution: {integrity: sha1-5sCiS9Ocpet+pnqY0vaZSX17zFU=}
     engines: {node: '>=20.19.0'}
-
-  domhandler@5.0.3:
-    resolution: {integrity: sha1-zDhff3UfHR/GUMITdIBCVFOMfTE=}
-    engines: {node: '>= 4'}
 
   domhandler@6.0.1:
     resolution: {integrity: sha1-dfNRoDpuEMNeCEGPnPDSh+AHl88=}
@@ -1800,6 +1798,10 @@ packages:
 
   nth-check@2.1.1:
     resolution: {integrity: sha1-yeq0KO/842zWuSySS9sADvHx7R0=}
+
+  nth-check@3.0.1:
+    resolution: {integrity: sha1-pe3pYGD38LdNfT2EJfKo8GEMV3Y=}
+    engines: {node: '>=20.19.0'}
 
   obug@3.0.0:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
@@ -3219,6 +3221,8 @@ snapshots:
 
   boolbase@1.0.0: {}
 
+  boolbase@2.0.0: {}
+
   ccount@2.0.1: {}
 
   character-entities-html4@2.1.0: {}
@@ -3263,13 +3267,13 @@ snapshots:
     dependencies:
       uncrypto: 0.1.3
 
-  css-select@6.0.0:
+  css-select@7.0.0:
     dependencies:
-      boolbase: 1.0.0
+      boolbase: 2.0.0
       css-what: 8.1.0
-      domhandler: 5.0.3
+      domhandler: 6.0.1
       domutils: 4.1.2
-      nth-check: 2.1.1
+      nth-check: 3.0.1
 
   css-selector-parser@3.3.0: {}
 
@@ -3511,13 +3515,7 @@ snapshots:
       domhandler: 6.0.1
       entities: 9.0.0
 
-  domelementtype@2.3.0: {}
-
   domelementtype@3.0.0: {}
-
-  domhandler@5.0.3:
-    dependencies:
-      domelementtype: 2.3.0
 
   domhandler@6.0.1:
     dependencies:
@@ -4141,6 +4139,10 @@ snapshots:
     dependencies:
       boolbase: 1.0.0
 
+  nth-check@3.0.1:
+    dependencies:
+      boolbase: 2.0.0
+
   obug@3.0.0: {}
 
   ofetch@1.5.1:
@@ -4461,7 +4463,7 @@ snapshots:
   svgo@4.1.0:
     dependencies:
       commander: 11.1.0
-      css-select: 6.0.0
+      css-select: 7.0.0
       css-tree: 3.2.1
       css-what: 8.1.0
       csso: 5.0.5
