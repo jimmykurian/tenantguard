@@ -18,3 +18,6 @@ overrides:
   # hast-util-from-html, which Starlight's Markdown pipeline brings in, pins parse5 ^7; the
   # published advisory for parse5 is fixed in 8.1.1, and no 7.x release has the fix.
   'parse5@<8.1.1': '^8.1.1'
+  # css-select 6, which svgo resolves, also pins domutils ^3; the published advisories for
+  # domutils are fixed in 4.1.0, and no 3.x release has the fix.
+  'domutils@<4.1.0': '^4.1.0'
